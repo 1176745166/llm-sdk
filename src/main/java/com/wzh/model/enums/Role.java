@@ -1,9 +1,11 @@
 package com.wzh.model.enums;
 
+import lombok.Getter;
+
 /**
  * @author wzh
  */
-
+@Getter
 public enum Role {
 
     user("user"),
@@ -12,9 +14,5 @@ public enum Role {
 
     Role(String value) {
         this.value = value;
-    }
-
-    public String getValue() {
-        return this.value;
     }
 }

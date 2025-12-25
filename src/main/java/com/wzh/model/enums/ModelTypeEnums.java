@@ -16,7 +16,7 @@ public enum ModelTypeEnums {
     DOUBAO("doubao"),
     DEEPSEEK("deepseek");
 
-    private String type;
+    private final String type;
 
     ModelTypeEnums(String type) {
         this.type = type;
