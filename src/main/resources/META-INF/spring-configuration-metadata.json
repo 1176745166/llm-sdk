@@ -1,0 +1,77 @@
+{
+    "groups": [
+      {
+        "name": "ai.models",
+        "type": "com.nullht.model.config.ModelConfigs",
+        "sourceType": "com.nullht.model.config.ModelConfigs"
+      }
+    ],
+    "properties": [
+      {
+        "name": "ai.models.model-configs",
+        "type": "java.util.List<com.nullht.model.config.ModelConfig>",
+        "description": "模型配置列表"
+      },
+      {
+        "name": "ai.models.model-configs[].type",
+        "type": "com.nullht.model.enums.ModelTypeEnums",
+        "description": "模型类型，参考 ModelTypeEnums 枚举"
+      },
+      {
+        "name": "ai.models.model-configs[].model-name",
+        "type": "java.lang.String",
+        "description": "模型名称"
+      },
+      {
+        "name": "ai.models.model-configs[].api-key",
+        "type": "java.lang.String",
+        "description": "API访问密钥"
+      },
+      {
+        "name": "ai.models.model-configs[].base-url",
+        "type": "java.lang.String",
+        "description": "基础API地址"
+      },
+      {
+        "name": "ai.models.model-configs[].max-retries",
+        "type": "java.lang.Integer",
+        "description": "最大重试次数",
+        "defaultValue": 3
+      },
+      {
+        "name": "ai.models.model-configs[].retry-interval",
+        "type": "java.lang.Long",
+        "description": "重试间隔时间(毫秒)",
+        "defaultValue": 1000
+      },
+      {
+        "name": "ai.models.model-configs[].connect-timeout",
+        "type": "java.lang.Integer",
+        "description": "连接超时时间(秒)",
+        "defaultValue": 10
+      },
+      {
+        "name": "ai.models.model-configs[].read-timeout",
+        "type": "java.lang.Integer",
+        "description": "读取超时时间(秒)",
+        "defaultValue": 30
+      },
+      {
+        "name": "ai.models.model-configs[].write-timeout",
+        "type": "java.lang.Integer",
+        "description": "写入超时时间(秒)",
+        "defaultValue": 30
+      },
+      {
+        "name": "ai.models.model-configs[].max-requests-per-second",
+        "type": "java.lang.Double",
+        "description": "每秒最大请求数（令牌数）",
+        "defaultValue": 10.0
+      },
+      {
+        "name": "ai.models.model-configs[].extra-params",
+        "type": "java.util.Map<java.lang.String,java.lang.Object>",
+        "description": "额外参数，用于扩展配置"
+      }
+    ]
+  }
