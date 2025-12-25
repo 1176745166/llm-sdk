@@ -2,6 +2,6 @@ package com.wzh.model;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication(scanBasePackages = "com.nullht.model")
+@SpringBootApplication(scanBasePackages = "com.wzh.model")
 public class ModelApplication {
 }

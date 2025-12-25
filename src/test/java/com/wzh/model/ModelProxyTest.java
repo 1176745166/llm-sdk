@@ -2,7 +2,6 @@ package com.wzh.model;
 
 import com.wzh.model.config.ModelConfigs;
 import com.wzh.model.enums.Role;
-import com.wzh.model.exception.ModelException;
 import com.wzh.model.model.request.ModelRequest;
 import com.wzh.model.model.response.ModelSynResponse;
 import com.wzh.model.service.ModelProxy;
@@ -10,9 +9,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;
-import reactor.core.publisher.Flux;
 
-import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
